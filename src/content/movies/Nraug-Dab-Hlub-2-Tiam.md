@@ -1,0 +1,27 @@
+---
+
+# Site Attributes
+title: "Nraug Dab Hlub 2 Tiam"
+permalink: "/movie/Nraug_Dab_Hlub_2_Tiam"
+
+# Movie Attributes
+synopsis: ""
+producer: ""
+director: ""
+writer: ""
+video_link: "https://www.youtube.com/watch?v=dcmLqYz2WYQ"
+genre: "Drama"
+year: ""
+release_type: "DVD"
+storage: ""
+thumbnail: "/assets/images/movie_thumbnails/no_thumbnail.png"
+publishing_company: "Hli Nra Production Entertainment"
+
+# Sequels + Parts
+base_movie: ""
+total_parts: 
+sequel: ""
+
+# Movie Cast
+cast: []
+---
