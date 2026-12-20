@@ -1,0 +1,27 @@
+:root {
+  --color-primary-100: #efe6ff;
+  --color-primary-200: #dfccff;
+  --color-primary-300: #dfccff;
+  --color-primary-400: #c099ff;
+  --color-primary-500: #b080ff;
+  --color-primary-600: #8d66cc;
+  --color-primary-700: #6a4d99;
+  --color-primary-800: #463366;
+  --color-primary-900: #231a33;
+
+  --color-bg-main: #090909;
+  --color-bg-card: #181324;
+  --color-bg-elevated-panel: #1a191d;
+  --color-bg-pill-button: #1e1529;
+
+  --color-text-default: #a299b8;
+  --color-text-secondary: #a299b8;
+  --color-text-secondary-text: #f7f2ff;
+  --color-text-accent: var(--color-primary-500);
+
+  --color-accent-500: var(--color-primary-500);
+  --color-accent-500-faded: color-mix(in srgb, var(--color-primary-500) 15%, transparent);
+
+  --color-stroke-default: #3d2d4f;
+  --color-stroke-subtle: #2a1f3d;
+}

@@ -1,0 +1,40 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+import Search01Icon from '@hugeicons/core-free-icons/Search01Icon';
+
+const icons = {
+  search: Search01Icon,
+};
+
+export type IconName = keyof typeof icons;
+
+interface Props extends HTMLAttributes<'svg'> {
+  name: IconName;
+  size?: number | string;
+}
+
+const { name, size = 24, ...attrs } = Astro.props;
+
+const toSvgAttribute = (prop: string) => prop.replace(/[A-Z]/g, (c) => `-${c.toLowerCase()}`);
+
+const elements = icons[name].map(([Tag, props]) => ({
+  Tag,
+  attributes: Object.fromEntries(
+    Object.entries(props)
+      .filter(([prop]) => prop !== 'key')
+      .map(([prop, value]) => [toSvgAttribute(prop), value]),
+  ),
+}));
+---
+
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 24 24"
+  width={size}
+  height={size}
+  fill="none"
+  aria-hidden="true"
+  {...attrs}
+>
+  {elements.map(({ Tag, attributes }) => <Tag {...attributes} />)}
+</svg>

@@ -1,0 +1,16 @@
+:root {
+  --font-family-base: var(--font-geist);
+  --font-family-button: var(--font-nunito);
+
+  --text-h1: 700 3rem/3.5rem var(--font-family-base);
+  --text-h2: 700 2.5rem/2.875rem var(--font-family-base);
+  --text-h3: 700 2rem/2.375rem var(--font-family-base);
+  --text-h4: 700 1.5rem/1.75rem var(--font-family-base);
+  --text-h5: 700 1.25rem/1.5rem var(--font-family-base);
+
+  --text-body: 400 1rem/1.5rem var(--font-family-base);
+  --text-body-semibold: 600 1rem/1.5rem var(--font-family-base);
+  --text-body-small: 400 0.875rem/1.25rem var(--font-family-base);
+
+  --text-button: 700 0.875rem/1rem var(--font-family-button);
+}

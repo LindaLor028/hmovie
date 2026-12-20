@@ -1,0 +1,10 @@
+@import './tokens/colors.css';
+@import './tokens/typography.css';
+
+body { font: var(--text-body); }
+h1 { font: var(--text-h1); }
+h2 { font: var(--text-h2); }
+h3 { font: var(--text-h3); }
+h4 { font: var(--text-h4); }
+h5 { font: var(--text-h5); }
+button { font: var(--text-button); }
